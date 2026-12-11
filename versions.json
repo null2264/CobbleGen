@@ -37,7 +37,7 @@
         { "mc": "26.1", "loader": "fabric", "java": "25", "testVersions": ["26.1", "26.1.1", "26.1.2", "26.2"] },
         { "mc": "26.1", "loader": "neoforge", "java": "25", "testVersions": ["26.1", "26.1.1", "26.1.2", "26.2"] },
 
-        { "mc": "26.3", "loader": "fabric", "java": "25", "testVersions": ["26.3"] },
-        { "mc": "26.3", "loader": "neoforge", "java": "25", "testVersions": ["26.3"] }
+        { "mc": "26.3", "loader": "fabric", "java": "25", "testVersions": ["26.3", "26.4"] },
+        { "mc": "26.3", "loader": "neoforge", "java": "25", "testVersions": ["26.3", "26.4"] }
     ]
 }
